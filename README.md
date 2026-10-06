@@ -12,7 +12,7 @@ I design and build products end to end, with a focus on machine learning systems
  
  • Bleach is my favorite anime
  
- • Hobbies: playing videos and reading manga
+ • Kylian Mbappé is my favorite athlete 
 
 <!--
 **dwmiquella/dwmiquella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
