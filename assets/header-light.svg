@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" role="img" aria-labelledby="t">
+  <title id="t">Derek — Artificial Intelligence, UC San Diego</title>
+  <rect width="880" height="150" rx="10" fill="#f4f7fb" stroke="#d8e0ea"/>
+  <!-- density-grid motif: a nod to heatmaps and analytics -->
+  <g fill="#2f5fa8">
+    <g opacity="0.12"><rect x="610" y="22" width="14" height="14" rx="2"/><rect x="630" y="22" width="14" height="14" rx="2"/><rect x="690" y="22" width="14" height="14" rx="2"/><rect x="770" y="22" width="14" height="14" rx="2"/><rect x="830" y="22" width="14" height="14" rx="2"/><rect x="610" y="62" width="14" height="14" rx="2"/><rect x="810" y="62" width="14" height="14" rx="2"/><rect x="630" y="102" width="14" height="14" rx="2"/><rect x="850" y="102" width="14" height="14" rx="2"/><rect x="590" y="82" width="14" height="14" rx="2"/></g>
+    <g opacity="0.28"><rect x="650" y="22" width="14" height="14" rx="2"/><rect x="730" y="22" width="14" height="14" rx="2"/><rect x="630" y="42" width="14" height="14" rx="2"/><rect x="790" y="42" width="14" height="14" rx="2"/><rect x="650" y="102" width="14" height="14" rx="2"/><rect x="830" y="82" width="14" height="14" rx="2"/><rect x="610" y="82" width="14" height="14" rx="2"/><rect x="770" y="102" width="14" height="14" rx="2"/></g>
+    <g opacity="0.5"><rect x="670" y="42" width="14" height="14" rx="2"/><rect x="750" y="42" width="14" height="14" rx="2"/><rect x="650" y="62" width="14" height="14" rx="2"/><rect x="790" y="82" width="14" height="14" rx="2"/><rect x="670" y="102" width="14" height="14" rx="2"/><rect x="730" y="102" width="14" height="14" rx="2"/></g>
+    <g opacity="0.8"><rect x="690" y="42" width="14" height="14" rx="2"/><rect x="670" y="62" width="14" height="14" rx="2"/><rect x="750" y="62" width="14" height="14" rx="2"/><rect x="690" y="82" width="14" height="14" rx="2"/><rect x="750" y="82" width="14" height="14" rx="2"/></g>
+    <g fill="#1d4ed8"><rect x="710" y="62" width="14" height="14" rx="2"/><rect x="730" y="62" width="14" height="14" rx="2"/><rect x="710" y="82" width="14" height="14" rx="2"/></g>
+  </g>
+  <text x="40" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#0d1b2e">Derek</text>
+  <text x="40" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#4a5a70">Artificial Intelligence · UC San Diego</text>
+</svg>

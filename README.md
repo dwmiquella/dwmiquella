@@ -1,30 +1,40 @@
-## Hey there /ᐠ. .ᐟ\ฅ
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Derek — Artificial Intelligence, UC San Diego" src="assets/header-light.svg" width="100%">
+</picture>
 
-I'm Derek, an Artificial Intelligence undergraduate @ UC San Diego
+I'm a first-year Artificial Intelligence student at UC San Diego. I build software around
+things I actually use: analytics for the games I play, small real-time multiplayer
+experiments, and tools that save time.
 
-I design and build products end to end, with a focus on machine learning systems, practical software, and video game extensions. Most projects are built with ___
+This year I'm focused on foundations (data structures, linear algebra, probability) and on
+moving from coursework in Java and MATLAB to complete, tested projects in Python and JavaScript.
 
-**Fun facts**
- 
- • I'm diamond in League of Legends & Valorant
- 
- • I have 3 cats: Ash, Melon, and Missle
- 
- • Bleach is my favorite anime
- 
- • Kylian Mbappé is my favorite athlete 
+### Projects
+
+**[lolheatmap](https://github.com/dwmiquella/lolheatmap)**: League of Legends positional heatmaps
+built from the Riot API, with an optional comparison against a high-elo reference on the same
+champion and role. Works offline in demo mode.
+<br><sub>Python · NumPy · SciPy · Matplotlib · Streamlit · pytest · GitHub Actions</sub>
+
+**[smiteshowdown](https://github.com/dwmiquella/smiteshowdown)**: a real-time, two-player browser
+duel. The server owns all game state, and it handles reconnects and same-tick timing races.
+[Play it](https://smiteshowdown.onrender.com) (the free host may take a minute to wake).
+<br><sub>Node.js · WebSockets · node:test · Render</sub>
+
+### Tools
+
+- **Used in projects:** Python, JavaScript (Node.js), Git, GitHub Actions
+- **Used in coursework:** Java, MATLAB
+- **Learning now:** C++, SQL, scikit-learn
+
+### Interests
+
+Machine learning for sports and esports analytics, game systems design, and practical automation.
+
+Outside of code: Real Madrid, ranked queue in League and Valorant, and three cats.
 
 <!--
-**dwmiquella/dwmiquella** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Contact: add only what you approve for public display, e.g.
+**Contact:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · your-public-email@example.com
 -->
