@@ -12,12 +12,12 @@ moving from coursework in Java and MATLAB to complete, tested projects in Python
 
 ### Projects
 
-**[lolheatmap](https://github.com/dwmiquella/lolheatmap)**: League of Legends positional heatmaps
+**[lol-heatmaps](https://github.com/dwmiquella/lol-heatmaps)**: League of Legends positional heatmaps
 built from the Riot API, with an optional comparison against a high-elo reference on the same
 champion and role. Works offline in demo mode.
 <br><sub>Python · NumPy · SciPy · Matplotlib · Streamlit · pytest · GitHub Actions</sub>
 
-**[smiteshowdown](https://github.com/dwmiquella/smiteshowdown)**: a real-time, two-player browser
+**[smite-showdown](https://github.com/dwmiquella/smite-showdown)**: a real-time, two-player browser
 duel. The server owns all game state, and it handles reconnects and same-tick timing races.
 [Play it](https://smiteshowdown.onrender.com) (the free host may take a minute to wake).
 <br><sub>Node.js · WebSockets · node:test · Render</sub>
