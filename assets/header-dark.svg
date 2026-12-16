@@ -9,6 +9,6 @@
     <g opacity="0.8"><rect x="690" y="42" width="14" height="14" rx="2"/><rect x="670" y="62" width="14" height="14" rx="2"/><rect x="750" y="62" width="14" height="14" rx="2"/><rect x="690" y="82" width="14" height="14" rx="2"/><rect x="750" y="82" width="14" height="14" rx="2"/></g>
     <g fill="#9cc2ff"><rect x="710" y="62" width="14" height="14" rx="2"/><rect x="730" y="62" width="14" height="14" rx="2"/><rect x="710" y="82" width="14" height="14" rx="2"/></g>
   </g>
-  <text x="40" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#f2f5fa">Derek</text>
+  <text x="40" y="70" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="600" fill="#f2f5fa">Derek<tspan dx="16" font-family="-apple-system, 'Segoe UI', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', Helvetica, Arial, sans-serif" font-size="26" font-weight="400" fill="#9fb0c8">(^・ω・^ )</tspan></text>
   <text x="40" y="104" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#9fb0c8">Artificial Intelligence · UC San Diego</text>
 </svg>
